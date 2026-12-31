@@ -1,28 +1,50 @@
-# Hi there, I'm VASILI POOJITHA SREE
+<div align="center">
 
-Focused on **web and mobile app development**, building practical projects and learning clean software fundamentals.
+  <!-- Animated Typing Header -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=640&lines=Hi+there%2C+I'm+VASILI+POOJITHA+SREE;Building+Web+%26+;Python+%7C+HTML%2FCSS+%7C+Java+%7C+C%2FC%2B%2B" alt="Typing SVG" />
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+  <p>
+    Focused on <strong>web and mobile app development</strong>, building practical apps with clean structure and version control.
+  </p>
+
+  <!-- Animated Wave Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:58A6FF&height=110&section=header" alt="Header wave" width="100%" />
+
+</div>
+
+---
+
+## Tech Stack & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,html,css,java,c,cpp,git,github&perline=8" alt="Tech stack icons" />
+</p>
+
+* **Languages:** Python, HTML5, CSS3, Java, C, C++
+* **Workflow & Tools:** Git, GitHub
 
 ---
 
 ## Featured Projects
 
-* **[Project Name 1](#)** — Short description of what the web or mobile app does and what you built. *(HTML, CSS, Python)*
-* **[Project Name 2](#)** — Short description of a core problem solved or feature implemented. *(Java / C++)*
-* **[Project Name 3](#)** — Short description of a script, prototype, or utility tool. *(Python, Git)*
+| Project | Focus | Highlights |
+| :--- | :--- | :--- |
+
+## GitHub Activity & Stats
+
+<div align="center">
+
+  <img src="https://github-readme-stats.vercel.app/api?username=poojithasree0006&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poojithasree0006&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+  <br />
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=poojithasree0006&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
 
 ---
 
-## GitHub Stats
-
-![YOUR_USERNAME's GitHub stats](https://github-readme-stats.vercel.app/api?username=poojithasree0006&show_icons=true&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=poojithasree0006&layout=compact&hide_border=true)
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:1F6FEB&height=90&section=footer" alt="Footer wave" width="100%" />
+</div>
