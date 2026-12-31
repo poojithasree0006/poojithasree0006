@@ -1,50 +1,108 @@
-<div align="center">
 
-  <!-- Animated Typing Header -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=640&lines=Hi+there%2C+I'm+VASILI+POOJITHA+SREE;Building+Web+%26+;Python+%7C+HTML%2FCSS+%7C+Java+%7C+C%2FC%2B%2B" alt="Typing SVG" />
-
-  <p>
-    Focused on <strong>web and mobile app development</strong>, building practical apps with clean structure and version control.
-  </p>
-
-  <!-- Animated Wave Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:58A6FF&height=110&section=header" alt="Header wave" width="100%" />
-
-</div>
-
----
-
-## Tech Stack & Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,html,css,java,c,cpp,git,github&perline=8" alt="Tech stack icons" />
+<!-- ANIMATED HEADER -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00D4FF,100:7B2FF7&height=200&section=header&text=VASILI%20POOJITHA%20SREE&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Software%20Engineer&descAlignY=58&descSize=18"/>
 </p>
 
-* **Languages:** Python, HTML5, CSS3, Java, C, C++
-* **Workflow & Tools:** Git, GitHub
+<!-- TYPING ANIMATION -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hello%2C+Welcome+to+my+GitHub!;B.Tech+AIML+Student;Python+Learner+%7C+Tech+Explorer;Exploring+AI+%26+Machine+Learning;Learning+Today%2C+Building+Tomorrow!" />
+</p>
 
----
+<h2 align="center">👩‍💻 About Me</h2>
 
-## Featured Projects
+<p align="center">
+  Hello! I'm <b>Poojitha Sree</b>, a B.Tech student specializing in
+  <b>Artificial Intelligence and Machine Learning</b>.
+  I'm passionate about technology, programming and innovation.
+</p>
 
-| Project | Focus | Highlights |
-| :--- | :--- | :--- |
+- 🎓 B.Tech – Artificial Intelligence & Machine Learning
+- 🐍 Learning Python Programming
+- 🤖 Exploring Artificial Intelligence & Machine Learning
+- 💻 Interested in Web Development
+- 🚀 Building creative projects
+- 🌱 Always learning and improving my skills
 
-## GitHub Activity & Stats
+<p align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="350"/>
+</p>
 
-<div align="center">
+<h2 align="center">💻 Tech Interests</h2>
 
-  <img src="https://github-readme-stats.vercel.app/api?username=poojithasree0006&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poojithasree0006&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AI-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-00A86B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
 
-  <br />
+<h2 align="center">🚀 Featured Projects</h2>
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=poojithasree0006&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<h3>🌉 SkillBridge</h3>
 
-</div>
+A student-focused platform designed to encourage skill sharing, collaboration and learning.
 
----
+- 📚 Knowledge Sharing
+- 🤝 Student Collaboration
+- 💡 Skill Development
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:1F6FEB&height=90&section=footer" alt="Footer wave" width="100%" />
-</div>
+<h2 align="center">🎯 Current Goals</h2>
+
+- Improve my Python programming skills.
+- Explore AI and Machine Learning.
+- Build real-world projects.
+- Improve problem-solving abilities.
+- Become a Software Engineer.
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=poojithasree0006&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=poojithasree0006&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+<h2 align="center">🐍 Contribution Graph</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/poojithasree0006/poojithasree0006/output/github-contribution-grid-snake.svg" width="100%"/>
+</p>
+
+<h2 align="center">🌐 Connect With Me</h2>
+
+<p align="center">
+  <a href="https://github.com/poojithasree0006">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/vasili-poojitha-sree-614793433/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mail:poojithasree0006@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  
+</p>
+<h2 align="center">🌐 Contributers and Friends</h2>
+<p align="center">
+  <b>KOLLOJUU RAVI CHARAN</b>
+
+- Build real-world projects.
+- Lead Developer and founder of Aiconekt Technologies
+- Founder of AstraCircle
+
+<p align="center">
+ <a href="https://github.com/RAVI-rtech">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ravicharan-">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+<p align="center">
+  <b>✨ Learn Continuously | Build Creatively | Grow Confidently ✨</b>
+</p>
+
+<!-- ANIMATED FOOTER -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00D4FF,100:7B2FF7&height=120&section=footer"/>
+</p>
